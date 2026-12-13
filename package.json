@@ -1,0 +1,12 @@
+{
+  "name": "pagezo",
+  "private": true,
+  "scripts": {
+    "fonts": "node scripts/install-fonts.mjs",
+    "postinstall": "node scripts/install-fonts.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.1.0",
+    "@fontsource-variable/plus-jakarta-sans": "^5.1.0"
+  }
+}

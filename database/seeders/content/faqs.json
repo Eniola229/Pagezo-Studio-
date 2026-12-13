@@ -1,0 +1,86 @@
+[
+  {
+    "question": "What is Pagezo?",
+    "answer": "Pagezo is an AI creative studio at pagezo.app. It helps small sellers, founders and creators make product photos, flyers, ads and videos without needing design or editing skills.",
+    "group": "general",
+    "sort": 1
+  },
+  {
+    "question": "Who is Pagezo for?",
+    "answer": "Pagezo is built for small sellers, founders and creators who need good-looking photos and videos quickly. If you sell online, run a business or post content, it is made for you.",
+    "group": "general",
+    "sort": 2
+  },
+  {
+    "question": "Does Pagezo work on my phone?",
+    "answer": "Yes. Pagezo works on phones as well as computers, so you can make a result wherever you are. You can also pick a light, dark or system theme.",
+    "group": "general",
+    "sort": 3
+  },
+  {
+    "question": "Can I use Pagezo in my language?",
+    "answer": "The site supports several languages. Use the globe button in the header to switch language and currency.",
+    "group": "general",
+    "sort": 4
+  },
+  {
+    "question": "Is there a free plan?",
+    "answer": "Yes. The free plan comes with signup credits, and exports carry a small Pagezo watermark. Paid plans remove the watermark.",
+    "group": "pricing",
+    "sort": 5
+  },
+  {
+    "question": "How much does Pagezo cost?",
+    "answer": "Plans and credit packs are shown on the pricing page, including the yearly discount. What you can do each period depends on your plan.",
+    "group": "pricing",
+    "sort": 6
+  },
+  {
+    "question": "How do credits work?",
+    "answer": "Every button shows its credit cost before you confirm, so there are no surprises. Plan credits are granted each period, and rollover depends on your plan. Purchased credit packs do not expire by default.",
+    "group": "pricing",
+    "sort": 7
+  },
+  {
+    "question": "Do I get my credits back if a job fails?",
+    "answer": "Yes. Failed jobs are refunded automatically, so you do not need to ask.",
+    "group": "pricing",
+    "sort": 8
+  },
+  {
+    "question": "Can I cancel anytime?",
+    "answer": "Yes. Cancel from Billing whenever you like. You keep access and any unused plan credits until the end of your current period.",
+    "group": "pricing",
+    "sort": 9
+  },
+  {
+    "question": "How do payments work?",
+    "answer": "Payments go through Bachs.io hosted checkout, and Pagezo never sees your card numbers. Prices show in your local currency when it is supported, and the billed amount is shown before you pay. Otherwise prices are in USD.",
+    "group": "pricing",
+    "sort": 10
+  },
+  {
+    "question": "What can I make with Pagezo?",
+    "answer": "In the photo studio you can remove backgrounds, make scenes, enhance photos and create flyers and ads. In the video studio you can turn photos, scripts or audio into videos, and the clipper cuts long videos into short clips.",
+    "group": "studio",
+    "sort": 11
+  },
+  {
+    "question": "Will the AI change my product in photos?",
+    "answer": "When you use the scene maker, your product pixels are kept locked, so only the scene around it changes. Prices and phone numbers on flyers and ads are rendered as exact text by code, not by AI.",
+    "group": "studio",
+    "sort": 12
+  },
+  {
+    "question": "Can I make a video with my own face or voice?",
+    "answer": "Yes, personal avatars and voice cloning are available. You must confirm the face or voice is your own or that you have written permission, and a consent record is kept.",
+    "group": "safety",
+    "sort": 13
+  },
+  {
+    "question": "Is my data safe, and can I delete it?",
+    "answer": "Your files are stored securely. You can export your data and delete it whenever you want.",
+    "group": "safety",
+    "sort": 14
+  }
+]

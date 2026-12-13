@@ -1,0 +1,224 @@
+{
+  "categories": [
+    {
+      "slug": "getting-started",
+      "name": "Getting started",
+      "icon": "rocket",
+      "description": "Make your first result and learn the basics.",
+      "sort": 1
+    },
+    {
+      "slug": "photo-studio",
+      "name": "Photo studio",
+      "icon": "image",
+      "description": "Backgrounds, scenes, flyers, ads and size packs.",
+      "sort": 2
+    },
+    {
+      "slug": "video-studio",
+      "name": "Video studio",
+      "icon": "video",
+      "description": "Photo to video, clips, demos and recordings.",
+      "sort": 3
+    },
+    {
+      "slug": "credits-and-billing",
+      "name": "Credits and billing",
+      "icon": "credit-card",
+      "description": "How credits, plans and payments work.",
+      "sort": 4
+    },
+    {
+      "slug": "safety-and-privacy",
+      "name": "Safety and privacy",
+      "icon": "shield",
+      "description": "Consent, your files and your data.",
+      "sort": 5
+    },
+    {
+      "slug": "account-and-settings",
+      "name": "Account and settings",
+      "icon": "settings",
+      "description": "Language, theme, support and your account.",
+      "sort": 6
+    }
+  ],
+  "articles": [
+    {
+      "category": "getting-started",
+      "slug": "first-result-in-two-minutes",
+      "title": "Create your first result in under two minutes",
+      "summary": "The quickest way to see what Pagezo can do.",
+      "body": "The fastest first result is a clean product photo.\n\n1. Sign up for the free plan. Your signup credits are ready straight away.\n2. Open the **Photo studio** and choose **Background remover**.\n3. Upload a photo of your product.\n4. Check the credit cost shown on the button, then confirm.\n5. Download your result.\n\nThat is it. Free plan exports carry a small Pagezo watermark, and paid plans remove it.\n\nIf you want to try something bigger, open the scene maker next. It puts your product in a new setting while keeping the product itself untouched.\n\nNot sure where to start? Every tool shows what it costs before you confirm, so you can explore without worrying. If something goes wrong, the job is refunded automatically.",
+      "sort": 1
+    },
+    {
+      "category": "getting-started",
+      "slug": "what-you-can-make",
+      "title": "What you can make with Pagezo",
+      "summary": "A quick tour of the studios and tools.",
+      "body": "Pagezo is split into a few studios.\n\n**Photo studio**\n- Background remover, scene maker and enhance\n- Flyer and ad maker\n- Size pack and batch mode\n- Brand kit\n\n**Video studio**\n- Photo to video\n- Script to video with avatars and voices\n- Launch video maker for startups\n- Audio to video\n\n**Other tools**\n- Record and polish, for camera and screen recordings\n- Website demo recorder\n- Video remix, to build on a reference video you own\n- Clipper, to cut long videos into short clips\n\nPick the tool closest to what you want to make. Each one shows its credit cost before you confirm. If you are unsure, contact support from the chat button and the team will point you in the right direction.",
+      "sort": 2
+    },
+    {
+      "category": "getting-started",
+      "slug": "free-plan-and-watermark",
+      "title": "The free plan and the Pagezo watermark",
+      "summary": "What the free plan includes and how to remove the watermark.",
+      "body": "The free plan comes with signup credits so you can try Pagezo before paying anything.\n\nExports from the free plan carry a small Pagezo watermark. Paid plans remove it.\n\n**Want to upgrade?**\n1. Open the pricing page.\n2. Pick a monthly or yearly plan. Yearly plans come with a discount.\n3. Check the billed amount shown before payment.\n4. Pay through the secure hosted checkout.\n\nSome paid plans offer an optional trial. A trial can be used once per account.\n\nPlans and credit packs are shown on the pricing page, and what you can do each period depends on your plan. If you only need a few extra credits, a credit pack may suit you better than a plan.",
+      "sort": 3
+    },
+    {
+      "category": "photo-studio",
+      "slug": "scene-maker-and-background-remover",
+      "title": "Remove backgrounds and make scenes",
+      "summary": "Clean cut-outs and new settings for your products.",
+      "body": "Two tools cover most product photo needs.\n\n**Background remover** cuts your product out so you get a clean image to use anywhere.\n\n**Scene maker** places your product in a new setting, such as a table, shelf or lifestyle scene. Your product pixels are kept locked, so the product looks exactly like the real thing. Only the scene around it is created.\n\n**To use either tool**\n1. Open the Photo studio.\n2. Choose the tool and upload your photo.\n3. For the scene maker, describe the setting you want.\n4. Confirm the credit cost and wait for the result.\n\nTry **Enhance** first if your photo is dark or flat. Good lighting in the original makes every tool work better.",
+      "sort": 4
+    },
+    {
+      "category": "photo-studio",
+      "slug": "flyers-and-ads",
+      "title": "Make flyers and ads with exact prices",
+      "summary": "Prices and phone numbers stay perfectly correct.",
+      "body": "The flyer and ad maker is designed for sellers who need details to be right.\n\nPrices, phone numbers and other key details are rendered as exact text by code, not by AI. That means the numbers you type are the numbers that appear, with no garbled digits.\n\n**To make a flyer or ad**\n1. Open the Photo studio and choose the flyer and ad maker.\n2. Upload your product photo.\n3. Enter your headline, price and phone number.\n4. Confirm the credit cost and generate.\n5. Download, or build a size pack from it.\n\nAlways read the final result once before you share it. If your brand kit is set up, your look stays consistent across everything you make.",
+      "sort": 5
+    },
+    {
+      "category": "photo-studio",
+      "slug": "size-pack",
+      "title": "Export for WhatsApp, Instagram, Facebook and marketplaces",
+      "summary": "One design, every size you need.",
+      "body": "Different places want different sizes. The size pack makes them all from a single design.\n\nIt covers sizes for WhatsApp status, Instagram, Facebook and marketplace listings.\n\n**How to use it**\n1. Finish your photo, flyer or ad.\n2. Choose the size pack option.\n3. Select the places you want to post to.\n4. Confirm the credit cost shown on the button.\n5. Download every size.\n\nThis saves you from cropping by hand and cutting off important parts of your design. If you post to the same places often, set up your brand kit too so everything matches.",
+      "sort": 6
+    },
+    {
+      "category": "photo-studio",
+      "slug": "batch-mode-and-brand-kit",
+      "title": "Batch mode and brand kit",
+      "summary": "Process many photos at once and keep your look consistent.",
+      "body": "**Batch mode** lets you process up to 20 photos in one go. It is ideal for a full product catalogue or a new collection.\n\n1. Open the Photo studio and choose a tool that supports batch mode.\n2. Upload up to 20 photos.\n3. Check the total credit cost shown on the button.\n4. Confirm and download your results.\n\n**Brand kit** stores your brand details so your results look consistent. Set it up once, then use it across your flyers and ads.\n\nIf a photo in a batch fails, the failed job is refunded automatically. Use batch mode with photos that were taken in similar lighting for the most consistent results.",
+      "sort": 7
+    },
+    {
+      "category": "video-studio",
+      "slug": "photo-to-video-and-script-to-video",
+      "title": "Photo to video and script to video",
+      "summary": "Turn photos or a script into a video.",
+      "body": "**Photo to video** animates a still photo. You can choose basic motion, which is the cheapest option, or AI motion for something more dynamic.\n\n**Script to video** turns your words into a video with stock or personal avatars and voices.\n\n**To make a video**\n1. Open the Video studio.\n2. Choose photo to video or script to video.\n3. Upload your photo or write your script.\n4. Pick your motion, avatar or voice.\n5. Confirm the credit cost and generate.\n\nPersonal avatars and voice cloning need you to confirm the face or voice is your own, or that you have written permission. See the article on avatar consent for details.",
+      "sort": 8
+    },
+    {
+      "category": "video-studio",
+      "slug": "launch-video-maker",
+      "title": "Make a launch video for your startup",
+      "summary": "A guided questionnaire and three script options.",
+      "body": "The launch video maker is built for founders who need a clear launch video without writing a script from scratch.\n\n1. Open the Video studio and choose the launch video maker.\n2. Answer the guided questionnaire about your product and who it is for.\n3. Pick from three script options.\n4. Choose your visuals and voice.\n5. Confirm the credit cost and generate.\n\nThe better your answers, the better the script. Be specific about the problem you solve and who has it.\n\nIf none of the three scripts feels right, you can adjust your answers and try again. Each run shows its credit cost first.",
+      "sort": 9
+    },
+    {
+      "category": "video-studio",
+      "slug": "how-the-clipper-works",
+      "title": "How the clipper works",
+      "summary": "Turn one long video into several short clips.",
+      "body": "The clipper takes a long video or podcast and cuts it into short, captioned clips.\n\nUpload only videos you own or have the right to use.\n\n1. Open the clipper and upload your long video or podcast.\n2. Pagezo finds the best moments.\n3. Review the suggested clips.\n4. Choose a format: vertical, square or landscape.\n5. Confirm the credit cost and download your clips.\n\nThe clips are made for TikTok, Reels, Shorts, X and LinkedIn, and they come with captions.\n\nClear audio gives better captions and better moment picks. If a job fails, your credits are refunded automatically.",
+      "sort": 10
+    },
+    {
+      "category": "video-studio",
+      "slug": "how-audio-to-video-works",
+      "title": "How audio to video works",
+      "summary": "Turn a podcast, voice note or music track into a captioned video.",
+      "body": "Audio to video makes a video from sound alone. It works with a podcast, a voice note or a music track, and adds captions.\n\n1. Open the Video studio and choose audio to video.\n2. Upload your audio file.\n3. Choose your look and caption style where options are offered.\n4. Confirm the credit cost shown on the button.\n5. Download your captioned video.\n\nIt is a good way to share audio on platforms where video gets more attention.\n\nMake sure you own the audio or have permission to use it. If you want to cut a long podcast into several short clips instead, try the clipper.",
+      "sort": 11
+    },
+    {
+      "category": "video-studio",
+      "slug": "website-demo-recorder",
+      "title": "How the website demo recorder works",
+      "summary": "Record your screen and get a polished demo.",
+      "body": "The website demo recorder turns a screen recording into a polished demo, with narration, auto zooms, captions and a device frame. You can add an intro and outro.\n\n1. Open the website demo recorder.\n2. Record your screen in the browser, narrating as you go.\n3. Pagezo adds auto zooms to follow the action.\n4. Choose captions, a device frame and your intro and outro.\n5. Confirm the credit cost and export.\n\nKeep each demo focused on one task. Short demos are easier to follow. Close any private tabs or notifications before you start recording.",
+      "sort": 12
+    },
+    {
+      "category": "video-studio",
+      "slug": "record-and-polish",
+      "title": "Record and polish your videos",
+      "summary": "Record in the browser or upload, then let AI tidy it up.",
+      "body": "Record and polish lets you record your camera and screen right in the browser, or upload a recording you already have.\n\nThe AI edit can:\n- Remove filler words and silences\n- Add captions\n- Reframe to vertical or square\n\n**Steps**\n1. Open Record and polish.\n2. Record, or upload your file.\n3. Choose which edits you want.\n4. Confirm the credit cost shown on the button.\n5. Download your finished video.\n\nRecord in a quiet place for the cleanest result. Using a phone? It works there too.",
+      "sort": 13
+    },
+    {
+      "category": "credits-and-billing",
+      "slug": "how-credits-work",
+      "title": "How credits work",
+      "summary": "What credits are and when you spend them.",
+      "body": "Credits pay for the work Pagezo does. Every button shows its credit cost before you confirm, so you always know before you spend.\n\n**Where credits come from**\n- Plan credits are granted each period. Whether unused credits roll over depends on your plan.\n- Free plan signup credits.\n- Credit packs you buy. These do not expire by default.\n\nPlans and packs are shown on the pricing page, and limits depend on your plan.\n\nIf a job fails, the credits are refunded automatically. You can read more in the article on refunded jobs.",
+      "sort": 14
+    },
+    {
+      "category": "credits-and-billing",
+      "slug": "why-was-my-job-refunded",
+      "title": "Why was my job refunded?",
+      "summary": "What an automatic refund means.",
+      "body": "If a job fails, Pagezo refunds the credits automatically. You do not need to contact anyone.\n\n**Why a job may fail**\n- A problem with the uploaded file\n- A temporary issue while the job was running\n- The result could not be completed\n\n**What to do**\n1. Check that your credits are back.\n2. Try the job again.\n3. If it keeps failing, try a different file or format.\n\nStill stuck? Open the chat button in the app, search the help centre, and then start a conversation with the team. Tell us what you were making so we can help faster.",
+      "sort": 15
+    },
+    {
+      "category": "credits-and-billing",
+      "slug": "cancel-your-plan",
+      "title": "How to cancel your plan",
+      "summary": "Cancel anytime from Billing.",
+      "body": "You can cancel your plan whenever you like.\n\n1. Open **Billing**.\n2. Choose the option to cancel your plan.\n3. Confirm.\n\nAfter you cancel, you keep access and your unused plan credits until the end of your current period. You will not be asked to pay again after that.\n\nCredit packs you have bought do not expire by default, so they stay on your account.\n\nIf you started with a trial, remember a trial can only be used once per account. Questions about billing? Contact support from the chat button.",
+      "sort": 16
+    },
+    {
+      "category": "safety-and-privacy",
+      "slug": "avatar-consent",
+      "title": "How avatar and voice consent works",
+      "summary": "Why we ask, and what we keep.",
+      "body": "Personal avatars and voice cloning use a real face or voice, so we ask for your consent.\n\n**When you create a personal avatar or cloned voice**\n1. You confirm the face or voice is your own, or that you have written permission from the person.\n2. Pagezo keeps a consent record.\n3. You can then use it in your videos.\n\nThis protects you and the people whose likeness is used.\n\nDo not upload someone's face or voice without their written permission. Stock avatars and voices are available if you do not want to use a personal one.",
+      "sort": 17
+    },
+    {
+      "category": "safety-and-privacy",
+      "slug": "your-files-and-data",
+      "title": "Your files and your data",
+      "summary": "How we handle what you upload.",
+      "body": "Your files are stored securely. You stay in control of them.\n\n**What you can do**\n- Export your data\n- Delete your data\n\n**What to upload**\nUpload only content you own or have permission to use. This applies to the clipper and video remix too. Video remix builds a similar original video or applies a style to your footage. It never copies a reference video.\n\nIf you have a privacy question, contact support from the chat button in the app.",
+      "sort": 18
+    },
+    {
+      "category": "account-and-settings",
+      "slug": "switch-language-and-currency",
+      "title": "Switch language and currency",
+      "summary": "Change how Pagezo looks and shows prices.",
+      "body": "Pagezo supports several languages.\n\n1. Find the **globe button** in the header.\n2. Choose your language.\n3. Choose your currency if the option is shown.\n\nPrices show in your local currency when it is supported. Otherwise they show in USD. The billed amount is always shown before payment, so check it at checkout.\n\nIf your language is missing, you can still use the site in another language and contact support to tell us what you need.\n\n**Good to know**\n- Your choice makes the site easier to read, and it works the same on phones.\n- If a price looks different from what you expected, check the currency first.\n- You can switch back at any time, as often as you like.",
+      "sort": 19
+    },
+    {
+      "category": "account-and-settings",
+      "slug": "change-theme",
+      "title": "Change the theme",
+      "summary": "Light, dark or system.",
+      "body": "Pagezo has three themes: light, dark and system.\n\n1. Open the theme option in the site.\n2. Choose **Light**, **Dark** or **System**.\n\n**System** follows your device. If your phone or computer switches to dark mode at night, Pagezo does too.\n\nYour choice applies as you browse, and it works the same on phones.\n\n**Which one should I pick?**\n- Light is easiest to read in bright rooms and outdoors.\n- Dark is gentler on the eyes at night.\n- System lets your device decide, so you never need to change it by hand.\n\nYou can change your mind at any time. Switching the theme does not change any of your files or results.",
+      "sort": 20
+    },
+    {
+      "category": "account-and-settings",
+      "slug": "delete-your-account",
+      "title": "Delete your account",
+      "summary": "Export your data first, then delete.",
+      "body": "You can delete your account and your data.\n\n**Before you delete**\n1. Download any results you want to keep.\n2. Export your data.\n3. If you have a paid plan, cancel it from Billing first.\n\n**To delete**\n1. Open your account settings.\n2. Choose the option to delete your account.\n3. Confirm.\n\nDeleting is permanent. Unused credits cannot be used after your account is gone. If you are not sure, contact support from the chat button and the team can help.",
+      "sort": 21
+    },
+    {
+      "category": "account-and-settings",
+      "slug": "contact-support",
+      "title": "Contact support",
+      "summary": "How to reach the team.",
+      "body": "We are here to help.\n\n1. Click the **floating chat button** in the app.\n2. Search the help centre first. Your answer may already be there.\n3. If not, start a conversation with the team.\n\nReplies also arrive by email, so you can leave the page and come back.\n\n**To get help faster, tell us**\n- What you were making\n- Which tool you used\n- What went wrong\n\nIf a job failed, your credits are refunded automatically.\n\nScreenshots or the file name can also help us find the problem quickly.",
+      "sort": 22
+    }
+  ]
+}

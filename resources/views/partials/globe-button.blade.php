@@ -1,0 +1,1 @@
+<button type="button" class="globe-btn" data-modal-open="prefs" aria-haspopup="dialog" aria-label="{{ __('Language and region') }}"><x-icon name="globe" :size="18" /> <span>{{ strtoupper($pz['locale']) }}</span></button>
